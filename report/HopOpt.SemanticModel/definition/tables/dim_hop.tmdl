@@ -1,0 +1,103 @@
+table dim_hop
+	lineageTag: ded5420e-af03-469c-8572-7f0d59233450
+
+	column hop_sk
+		dataType: int64
+		lineageTag: 16bf862d-1099-41d0-98eb-fe4db27ff138
+		summarizeBy: none
+		sourceColumn: hop_sk
+
+	column hop_key
+		dataType: string
+		lineageTag: 93b24733-0cc4-47d4-8f71-303f36c5d708
+		sourceColumn: hop_key
+
+	column hop_name
+		dataType: string
+		lineageTag: 206fc4a6-90ad-4648-8049-e9da3509e07a
+		sourceColumn: hop_name
+
+	column country
+		dataType: string
+		lineageTag: 1053dbd8-ed09-4c1b-b508-b17914cf42a8
+		sourceColumn: country
+
+	column brewing_purpose
+		dataType: string
+		lineageTag: 8bcef016-366b-4a78-8411-c40446fb28a8
+		sourceColumn: brewing_purpose
+
+	column avg_alpha
+		dataType: double
+		lineageTag: bd35d0f0-21ab-41f8-aaaf-728f1472bc6f
+		sourceColumn: avg_alpha
+
+	column avg_beta
+		dataType: double
+		lineageTag: 925de420-8cff-4dab-b435-c7f8834ebf24
+		sourceColumn: avg_beta
+
+	column avg_oil
+		dataType: double
+		lineageTag: 2ac30c95-1782-41b3-8660-bcb87dd5155f
+		sourceColumn: avg_oil
+
+	column avg_cohumulone
+		dataType: double
+		lineageTag: cc83a7b6-f31a-4617-a291-977b9c6349dd
+		sourceColumn: avg_cohumulone
+
+	column aroma_citrus
+		dataType: int64
+		lineageTag: e9e4c51e-cc94-42ed-b4e5-ebed66715895
+		sourceColumn: aroma_citrus
+
+	column aroma_resin_pine
+		dataType: int64
+		lineageTag: 7598bdf2-2c52-4746-803d-682c75cc0822
+		sourceColumn: aroma_resin_pine
+
+	column aroma_spice
+		dataType: int64
+		lineageTag: a8119b60-1c66-4a70-824f-3e27845a4f23
+		sourceColumn: aroma_spice
+
+	column aroma_herbal
+		dataType: int64
+		lineageTag: e6530ac1-b37f-48e2-bd08-5dd04c61f08c
+		sourceColumn: aroma_herbal
+
+	column aroma_grassy
+		dataType: int64
+		lineageTag: feb00cb5-f6e0-49d4-8af0-25305f203f36
+		sourceColumn: aroma_grassy
+
+	column aroma_floral
+		dataType: int64
+		lineageTag: fbd9573e-3731-4b70-ab82-fbbb353e8866
+		sourceColumn: aroma_floral
+
+	column aroma_berry
+		dataType: int64
+		lineageTag: 7c596e22-ab4f-4fec-bf4e-912e96eee11b
+		sourceColumn: aroma_berry
+
+	column aroma_stone_fruit
+		dataType: int64
+		lineageTag: 48ee4acd-d6ab-414b-8076-fc9a8c937779
+		sourceColumn: aroma_stone_fruit
+
+	column aroma_tropical_fruit
+		dataType: int64
+		lineageTag: 883a5cad-2cbf-422a-b1b2-22ddb682724e
+		sourceColumn: aroma_tropical_fruit
+
+	partition dim_hop = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "hopopt_dwh"),
+				    gold_dim_hop = Source{[Schema="gold",Item="dim_hop"]}[Data]
+				in
+				    gold_dim_hop
+

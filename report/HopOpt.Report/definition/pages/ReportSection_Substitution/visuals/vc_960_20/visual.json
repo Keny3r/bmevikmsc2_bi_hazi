@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "vc_960_20",
+  "position": {
+    "x": 1070,
+    "y": 66,
+    "z": 2000,
+    "height": 246.36363636363635,
+    "width": 180.90909090909091,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "Total Potential Savings (EUR)"
+                }
+              },
+              "queryRef": "fact_beer_cost.Total Potential Savings (EUR)",
+              "nativeQueryRef": "Megtakarítás"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Potenciális megtakarítás'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

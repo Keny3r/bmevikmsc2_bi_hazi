@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "vc_20_110",
+  "position": {
+    "x": 20,
+    "y": 214,
+    "z": 1000,
+    "height": 490,
+    "width": 600,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "scatterChart",
+    "query": {
+      "queryState": {
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_hop_market"
+                    }
+                  },
+                  "Property": "Total Area (ha)"
+                }
+              },
+              "queryRef": "fact_hop_market.Total Area (ha)",
+              "nativeQueryRef": "Termőterület (ha)"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_hop_market"
+                    }
+                  },
+                  "Property": "production_yoy_change_pct"
+                }
+              },
+              "queryRef": "fact_hop_market.production_yoy_change_pct",
+              "nativeQueryRef": "Termésváltozás YoY (%)",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_hop_market"
+                    }
+                  },
+                  "Property": "price_yoy_change_pct"
+                }
+              },
+              "queryRef": "fact_hop_market.price_yoy_change_pct",
+              "nativeQueryRef": "Árváltozás YoY (%)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Piaci Kockázat: Termésváltozás (%) vs. Árváltozás (%) szóródása'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 334.46143690315148,
+            "y": 301.17685798484285
+          },
+          "nodeIndex": "dim_hop",
+          "nodeLineageTag": "ded5420e-af03-469c-8572-7f0d59233450",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 775.69219706267211,
+            "y": 167.7619002339909
+          },
+          "nodeIndex": "dim_hop_substitution",
+          "nodeLineageTag": "5c490684-f118-4e99-9418-fe08364540f1",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 306.7674301979232
+          },
+          "nodeIndex": "dim_recipe",
+          "nodeLineageTag": "d74f517c-569c-4a4c-bdaf-fe8a48d9b51b",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 143.71496322009369,
+            "y": 654.06275318690177
+          },
+          "nodeIndex": "dim_time",
+          "nodeLineageTag": "7493ca54-1839-4177-9ca4-356beff1aa5f",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 333.70420244869808,
+            "y": -50
+          },
+          "nodeIndex": "fact_beer_cost",
+          "nodeLineageTag": "8bc72594-4c18-41c1-a7ac-78c10b91f1b4",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 619.75934339112291,
+            "y": 517.60338957176327
+          },
+          "nodeIndex": "fact_hop_market",
+          "nodeLineageTag": "c6a6864e-62cf-4d62-809c-6e63b9e4d6d8",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Az összes tábla",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Az összes tábla",
+  "defaultDiagram": "Az összes tábla"
+}

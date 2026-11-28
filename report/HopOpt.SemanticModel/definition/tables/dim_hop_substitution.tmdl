@@ -1,0 +1,60 @@
+table dim_hop_substitution
+	lineageTag: 5c490684-f118-4e99-9418-fe08364540f1
+
+	column substitution_sk
+		dataType: int64
+		lineageTag: fa3ea4f1-254e-4abb-9ec6-c3a1f7ea05fa
+		summarizeBy: none
+		sourceColumn: substitution_sk
+
+	column source_hop_sk
+		dataType: int64
+		lineageTag: c9eccaf3-b624-4404-b6da-a88175e05c5e
+		summarizeBy: none
+		sourceColumn: source_hop_sk
+
+	column source_hop_name
+		dataType: string
+		lineageTag: 75e20c59-3ca4-4253-81cd-a6431dd99c43
+		sourceColumn: source_hop_name
+
+	column substitute_hop_sk
+		dataType: int64
+		lineageTag: b2f84489-8b2d-4b26-b666-4075ca15242c
+		summarizeBy: none
+		sourceColumn: substitute_hop_sk
+
+	column substitute_hop_name
+		dataType: string
+		lineageTag: 2c432703-bd3d-4ee5-beab-d1915567f657
+		sourceColumn: substitute_hop_name
+
+	column rank
+		dataType: int64
+		lineageTag: 46944606-d2b9-4b51-aded-21ebc4fe7357
+		sourceColumn: rank
+
+	column similarity_score
+		dataType: double
+		lineageTag: 00e233d0-89b4-4978-96ba-b8de7afd82fd
+		sourceColumn: similarity_score
+
+	column flavor_risk_score
+		dataType: double
+		lineageTag: e39bdcfb-e926-43ff-b403-f7390606707a
+		sourceColumn: flavor_risk_score
+
+	column alpha_diff
+		dataType: double
+		lineageTag: 2cd7b955-7694-49d7-bf76-d93129159b53
+		sourceColumn: alpha_diff
+
+	partition dim_hop_substitution = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "hopopt_dwh"),
+				    gold_dim_hop_substitution = Source{[Schema="gold",Item="dim_hop_substitution"]}[Data]
+				in
+				    gold_dim_hop_substitution
+

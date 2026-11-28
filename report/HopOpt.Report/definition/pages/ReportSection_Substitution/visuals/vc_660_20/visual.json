@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "vc_660_20",
+  "position": {
+    "x": 886,
+    "y": 66,
+    "z": 1000,
+    "height": 246.36363636363635,
+    "width": 182.72727272727272,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "Total Hop Cost (EUR)"
+                }
+              },
+              "queryRef": "fact_beer_cost.Total Hop Cost (EUR)",
+              "nativeQueryRef": "Eredeti költség"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Eredeti receptköltség'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

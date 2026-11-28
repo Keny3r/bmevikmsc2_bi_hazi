@@ -1,0 +1,24 @@
+table dim_time
+	lineageTag: 7493ca54-1839-4177-9ca4-356beff1aa5f
+
+	column time_sk
+		dataType: int64
+		lineageTag: 1fb0a904-e255-440a-8744-f6f7298bc1d4
+		summarizeBy: none
+		sourceColumn: time_sk
+
+	column year
+		dataType: int64
+		lineageTag: aa586850-2554-4be8-860f-0e1062618e75
+		summarizeBy: none
+		sourceColumn: year
+
+	partition dim_time = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "hopopt_dwh"),
+				    gold_dim_time = Source{[Schema="gold",Item="dim_time"]}[Data]
+				in
+				    gold_dim_time
+

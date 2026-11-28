@@ -1,0 +1,19 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: hu-HU
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["dim_time","dim_hop","dim_recipe","dim_hop_substitution","fact_hop_market","fact_beer_cost"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_time
+ref table dim_hop
+ref table dim_recipe
+ref table dim_hop_substitution
+ref table fact_hop_market
+ref table fact_beer_cost
+

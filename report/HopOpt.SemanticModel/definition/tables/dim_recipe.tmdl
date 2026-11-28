@@ -1,0 +1,49 @@
+table dim_recipe
+	lineageTag: d74f517c-569c-4a4c-bdaf-fe8a48d9b51b
+
+	column recipe_sk
+		dataType: int64
+		lineageTag: e6097da6-c9dc-46f3-be54-7f94a910be47
+		summarizeBy: none
+		sourceColumn: recipe_sk
+
+	column recipe_nk
+		dataType: int64
+		lineageTag: 43dfb98b-21ca-4370-85ad-2dc908d394a4
+		summarizeBy: none
+		sourceColumn: recipe_nk
+
+	column recipe_name
+		dataType: string
+		lineageTag: eca23a13-0c08-4cc3-8069-81a6962d5cdd
+		sourceColumn: recipe_name
+
+	column style
+		dataType: string
+		lineageTag: c6662f49-86fc-4cb3-aecd-1b3cc5d9c290
+		sourceColumn: style
+
+	column abv
+		dataType: double
+		lineageTag: 3ee48b1c-be74-4294-b59d-f39626d28b0c
+		sourceColumn: abv
+
+	column ibu
+		dataType: double
+		lineageTag: d4e35ff4-c4e8-41a7-8647-6d609a7384ae
+		sourceColumn: ibu
+
+	column batch_volume_liters
+		dataType: double
+		lineageTag: 6df8d3af-fadc-4272-a6fa-140ffda8e8a3
+		sourceColumn: batch_volume_liters
+
+	partition dim_recipe = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "hopopt_dwh"),
+				    gold_dim_recipe = Source{[Schema="gold",Item="dim_recipe"]}[Data]
+				in
+				    gold_dim_recipe
+

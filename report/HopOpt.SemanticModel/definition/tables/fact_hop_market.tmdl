@@ -1,0 +1,77 @@
+table fact_hop_market
+	lineageTag: c6a6864e-62cf-4d62-809c-6e63b9e4d6d8
+
+	measure 'Avg Price (EUR/kg)' = AVERAGE(fact_hop_market[price_eur_per_kg])
+		formatString: #,0.00 €
+		lineageTag: 636ba861-19de-44c9-bd7a-03caece76b6c
+
+	measure 'Total Production (tonnes)' = SUM(fact_hop_market[production_tonnes])
+		formatString: #,0.0
+		lineageTag: 3f743ca5-999e-4810-9671-3930d0db7cfb
+
+	measure 'Total Area (ha)' = SUM(fact_hop_market[area_ha])
+		formatString: #,0.0
+		lineageTag: bae696e5-6f49-440d-8e1e-99b95c758614
+
+	column market_fact_sk
+		dataType: int64
+		lineageTag: 8d6c0bcd-fb4c-478d-8d23-0da2412c0e59
+		summarizeBy: none
+		sourceColumn: market_fact_sk
+
+	column time_sk
+		dataType: int64
+		lineageTag: 510c5725-9758-4157-89eb-426996d921ab
+		summarizeBy: none
+		sourceColumn: time_sk
+
+	column hop_sk
+		dataType: int64
+		lineageTag: b52338ca-92e0-4ac6-abe3-06c6746f027d
+		summarizeBy: none
+		sourceColumn: hop_sk
+
+	column area_ha
+		dataType: double
+		lineageTag: d7f83768-2394-4088-b20f-b30d92e04edc
+		sourceColumn: area_ha
+
+	column production_tonnes
+		dataType: double
+		lineageTag: c0abc11b-9329-4323-9a9b-93c88d3f3c7f
+		sourceColumn: production_tonnes
+
+	column price_eur_per_kg
+		dataType: double
+		lineageTag: 87725609-a84b-402e-a979-b089c336b3c6
+		sourceColumn: price_eur_per_kg
+
+	column price_eur_per_tonne
+		dataType: double
+		lineageTag: c3a23112-1881-4a75-a889-320a58c65bec
+		sourceColumn: price_eur_per_tonne
+
+	column area_yoy_change_pct
+		dataType: double
+		lineageTag: 8dccbb02-038a-49b9-87f2-b3a55a34350e
+		sourceColumn: area_yoy_change_pct
+
+	column production_yoy_change_pct
+		dataType: double
+		lineageTag: 4f672d2b-41d9-4028-9e8d-556be95fb8a3
+		sourceColumn: production_yoy_change_pct
+
+	column price_yoy_change_pct
+		dataType: double
+		lineageTag: e14e69df-26e9-4a4f-a471-aa3d1120032a
+		sourceColumn: price_yoy_change_pct
+
+	partition fact_hop_market = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "hopopt_dwh"),
+				    gold_fact_hop_market = Source{[Schema="gold",Item="fact_hop_market"]}[Data]
+				in
+				    gold_fact_hop_market
+

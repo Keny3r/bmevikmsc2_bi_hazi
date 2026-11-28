@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "vc_20_120",
+  "position": {
+    "x": 20,
+    "y": 256,
+    "z": 2000,
+    "height": 446,
+    "width": 490,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_recipe"
+                    }
+                  },
+                  "Property": "recipe_name"
+                }
+              },
+              "queryRef": "dim_recipe.recipe_name",
+              "nativeQueryRef": "recipe_name",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "Total Hop Cost (EUR)"
+                }
+              },
+              "queryRef": "fact_beer_cost.Total Hop Cost (EUR)",
+              "nativeQueryRef": "Total Hop Cost (EUR)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Receptek rangsora alapanyagköltség alapján (EUR)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

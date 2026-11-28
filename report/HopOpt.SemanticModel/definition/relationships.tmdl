@@ -1,0 +1,24 @@
+relationship rel_time_market
+	fromColumn: fact_hop_market.time_sk
+	toColumn: dim_time.time_sk
+
+relationship rel_hop_market
+	fromColumn: fact_hop_market.hop_sk
+	toColumn: dim_hop.hop_sk
+
+relationship rel_time_beer_cost
+	fromColumn: fact_beer_cost.time_sk
+	toColumn: dim_time.time_sk
+
+relationship rel_recipe_beer_cost
+	fromColumn: fact_beer_cost.recipe_sk
+	toColumn: dim_recipe.recipe_sk
+
+relationship rel_hop_beer_cost
+	fromColumn: fact_beer_cost.hop_sk
+	toColumn: dim_hop.hop_sk
+
+relationship rel_hop_substitution
+	fromColumn: dim_hop_substitution.source_hop_sk
+	toColumn: dim_hop.hop_sk
+

@@ -1,0 +1,388 @@
+3,"t","National Hop Report: Released December 19, 2025, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+3,"t","Hop Area Harvested, Yield, Production, Price, and Value – States and United States: 2023-2025"
+3,"h","","","","","",""
+3,"h","State","Area","Yield","","Price","Value"
+3,"h","and","harvested","per","Production","per","of"
+3,"h","year","","acre","","pound","production"
+3,"h","","","","","",""
+3,"u","","(acres)","(pounds)","(1,000 pounds)","(dollars)","(1,000 dollars)"
+3,"d","Idaho",,,,,
+3,"d","2023",8645,1949,16853.0,5.40,91006
+3,"d","2024",5797,2273,13178.8,5.20,68530
+3,"d","2025",5102,2281,11637.2,5.40,62841
+3,"d","",,,,,
+3,"d","Oregon",,,,,
+3,"d","2023",6822,1558,10629.7,6.15,65373
+3,"d","2024",5635,1732,9759.3,5.80,56604
+3,"d","2025",5354,1759,9417.9,5.90,55566
+3,"d","",,,,,
+3,"d","Washington",,,,,
+3,"d","2023",38851,1971,76559.8,5.30,405767
+3,"d","2024",33361,1922,64134.1,5.00,320671
+3,"d","2025",31198,1990,62088.3,5.30,329068
+3,"d","",,,,,
+3,"d","United States",,,,,
+3,"d","2023",54318,1915,104042.5,5.40,562146
+3,"d","2024",44793,1944,87072.2,5.12,445805
+3,"d","2025",41654,1996,83143.4,5.38,447475
+3,"c",""
+8,"t","National Hop Report: Released December 19, 2025, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+8,"t","Hop Organic Area Harvested, Yield, and Production – United States: 2023-2025"
+8,"h","","","",""
+8,"h","","Area","Yield",""
+8,"h","Year","harvested","per","Production"
+8,"h","","","acre",""
+8,"h","","","",""
+8,"u","","(acres)","(pounds)","(1,000 pounds)"
+8,"d","2023",634,1679,1064.7
+8,"d","2024",482,1355,652.9
+8,"d","2025",409,1615,660.7
+8,"c",""
+1,"t","National Hop Report: Released December 19, 2025, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+1,"t","Hop Area Harvested, Yield, and Production by Variety – States and United States: 2023-2025"
+1,"h","","","",""
+1,"h","State","Area harvested","Area harvested","Area harvested"
+1,"h","and","","",""
+1,"h","variety","2023","2024","2025"
+1,"h","","","",""
+1,"u","","(acres)","(acres)","(acres)"
+1,"d","Idaho",,,
+1,"d","Amarillo R, VGXP01",537,514,503
+1,"d","Apollo TM",209,210,"(D)"
+1,"d","Cascade",699,324,"(D)"
+1,"d","Cashmere",91,"(D)","(D)"
+1,"d","Chinook",409,192,"(D)"
+1,"d","Citra R, HBC 394",1014,609,729
+1,"d","Columbus/Tomahawk R /Zeus (CTZ)",1059,811,775
+1,"d","Comet",108,"(D)","(D)"
+1,"d","El Dorado R",242,"(D)","(D)"
+1,"d","Elani R, YQH 1320",8,8,8
+1,"d","",,,
+1,"d","Eureka! TM",525,374,"(D)"
+1,"d","Hallertauer Mittelfruher",159,160,44
+1,"d","Helios TM, HS15619",503,511,"(D)"
+1,"d","Idaho 7 R",290,243,260
+1,"d","Mosaic R, HBC 369",1120,495,558
+1,"d","Mt. Rainier",66,-,-
+1,"d","Saaz",380,372,84
+1,"d","Simcoe R, YCR 14",257,97,97
+1,"d","Willamette",459,158,158
+1,"d","Experimental","(D)",31,"(D)"
+1,"d","",,,
+1,"d","Other varieties 1/",510,688,1886
+1,"d","",,,
+1,"d","Total",8645,5797,5102
+1,"d","",,,
+1,"d","Oregon",,,
+1,"d","Amarillo R, VGXP01",204,227,213
+1,"d","Cascade",629,487,487
+1,"d","Centennial",386,422,417
+1,"d","Chinook",76,62,103
+1,"d","Citra R, HBC 394",1528,1260,1525
+1,"d","Crystal",240,228,160
+1,"d","Liberty",25,25,"(D)"
+1,"d","Mosaic R, HBC 369",847,653,684
+1,"d","Mt. Hood",188,142,118
+1,"d","Mt. Rainier",109,"(D)",-
+1,"d","",,,
+1,"d","Nugget",375,252,157
+1,"d","Simcoe R, YCR 14",466,447,431
+1,"d","Sterling",30,45,44
+1,"d","Strata R, OR 91331",839,574,326
+1,"d","Tahoma",104,"(D)",-
+1,"d","Willamette",439,266,227
+1,"d","Experimental","(D)","(D)",33
+1,"d","",,,
+1,"d","Other varieties 1/",337,545,429
+1,"d","",,,
+1,"d","Total",6822,5635,5354
+1,"c",""
+1,"c","See footnote(s) at end of table.","--continued"
+6,"t","National Hop Report: Released December 19, 2025, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+6,"t","Hop Area Harvested, Yield, and Production by Variety – States and United States: 2023-2025 (continued)"
+6,"h","","","",""
+6,"h","State","Yield per acre","Yield per acre","Yield per acre"
+6,"h","and","","",""
+6,"h","variety","2023","2024","2025"
+6,"h","","","",""
+6,"u","","(pounds)","(pounds)","(pounds)"
+6,"d","Idaho",,,
+6,"d","Amarillo R, VGXP01",1589,1891,1913
+6,"d","Apollo TM",2744,2709,"(D)"
+6,"d","Cascade",1957,2136,"(D)"
+6,"d","Cashmere",1321,"(D)","(D)"
+6,"d","Chinook",2047,1903,"(D)"
+6,"d","Citra R, HBC 394",1581,1579,1631
+6,"d","Columbus/Tomahawk R /Zeus (CTZ)",2638,3336,3402
+6,"d","Comet",1877,"(D)","(D)"
+6,"d","El Dorado R",2256,"(D)","(D)"
+6,"d","Elani R, YQH 1320",1158,2673,2657
+6,"d","",,,
+6,"d","Eureka! TM",2308,2592,"(D)"
+6,"d","Hallertauer Mittelfruher",1085,1693,1474
+6,"d","Helios TM, HS15619",1736,3092,"(D)"
+6,"d","Idaho 7 R",2572,2680,2885
+6,"d","Mosaic R, HBC 369",2442,2644,2524
+6,"d","Mt. Rainier",1572,"(X)","(X)"
+6,"d","Saaz",524,813,1222
+6,"d","Simcoe R, YCR 14",1312,1392,1425
+6,"d","Willamette",1440,1501,1462
+6,"d","Experimental","(D)",1691,"(D)"
+6,"d","",,,
+6,"d","Other varieties 1/",1778,2013,2191
+6,"d","",,,
+6,"d","Total",1949,2273,2281
+6,"d","",,,
+6,"d","Oregon",,,
+6,"d","Amarillo R, VGXP01",1841,1727,2064
+6,"d","Cascade",1633,1634,1623
+6,"d","Centennial",1057,1459,1400
+6,"d","Chinook",1453,1510,1731
+6,"d","Citra R, HBC 394",1290,1698,1678
+6,"d","Crystal",1422,1432,1633
+6,"d","Liberty",835,1233,"(D)"
+6,"d","Mosaic R, HBC 369",1907,2203,2355
+6,"d","Mt. Hood",1373,1548,1925
+6,"d","Mt. Rainier",1497,"(D)","(X)"
+6,"d","",,,
+6,"d","Nugget",2236,2268,2000
+6,"d","Simcoe R, YCR 14",1225,1337,1314
+6,"d","Sterling",1859,1451,1452
+6,"d","Strata R, OR 91331",1617,1961,2128
+6,"d","Tahoma",1884,"(D)","(X)"
+6,"d","Willamette",1524,1465,1631
+6,"d","Experimental","(D)","(D)",1629
+6,"d","",,,
+6,"d","Other varieties 1/",1934,1757,1645
+6,"d","",,,
+6,"d","Total",1558,1732,1759
+6,"c",""
+6,"c","See footnote(s) at end of table.","--continued"
+2,"t","National Hop Report: Released December 19, 2025, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+2,"t","Hop Area Harvested, Yield, and Production by Variety – States and United States: 2023-2025 (continued)"
+2,"h","","","",""
+2,"h","State","Production","Production","Production"
+2,"h","and","","",""
+2,"h","variety","2023","2024","2025"
+2,"h","","","",""
+2,"u","","(1,000 pounds)","(1,000 pounds)","(1,000 pounds)"
+2,"d","Idaho",,,
+2,"d","Amarillo R, VGXP01",853.3,972.0,962.2
+2,"d","Apollo TM",573.5,568.9,"(D)"
+2,"d","Cascade",1367.9,692.1,"(D)"
+2,"d","Cashmere",120.2,"(D)","(D)"
+2,"d","Chinook",837.2,365.4,"(D)"
+2,"d","Citra R, HBC 394",1603.1,961.6,1189.0
+2,"d","Columbus/Tomahawk R /Zeus (CTZ)",2793.6,2705.5,2636.6
+2,"d","Comet",202.7,"(D)","(D)"
+2,"d","El Dorado R",546.0,"(D)","(D)"
+2,"d","Elani R, YQH 1320",9.3,21.4,21.3
+2,"d","",,,
+2,"d","Eureka! TM",1211.7,969.4,"(D)"
+2,"d","Hallertauer Mittelfruher",172.5,270.9,64.9
+2,"d","Helios TM, HS15619",873.2,1580.0,"(D)"
+2,"d","Idaho 7 R",745.9,651.2,750.1
+2,"d","Mosaic R, HBC 369",2735.0,1308.8,1408.4
+2,"d","Mt. Rainier",103.8,-,-
+2,"d","Saaz",199.1,302.4,102.6
+2,"d","Simcoe R, YCR 14",337.2,135.0,138.2
+2,"d","Willamette",661.0,237.2,231.0
+2,"d","Experimental","(D)",52.4,"(D)"
+2,"d","",,,
+2,"d","Other varieties 1/",906.8,1384.6,4132.9
+2,"d","",,,
+2,"d","Total",16853.0,13178.8,11637.2
+2,"d","",,,
+2,"d","Oregon",,,
+2,"d","Amarillo R, VGXP01",375.6,392.0,439.6
+2,"d","Cascade",1027.2,795.8,790.4
+2,"d","Centennial",408.0,615.7,583.8
+2,"d","Chinook",110.4,93.6,178.3
+2,"d","Citra R, HBC 394",1971.1,2139.5,2559.0
+2,"d","Crystal",341.3,326.5,261.3
+2,"d","Liberty",20.9,30.8,"(D)"
+2,"d","Mosaic R, HBC 369",1615.2,1438.6,1610.8
+2,"d","Mt. Hood",258.1,219.8,227.2
+2,"d","Mt. Rainier",163.2,"(D)",-
+2,"d","",,,
+2,"d","Nugget",838.5,571.5,314.0
+2,"d","Simcoe R, YCR 14",570.9,597.6,566.3
+2,"d","Sterling",55.8,65.3,63.9
+2,"d","Strata R, OR 91331",1356.7,1125.6,693.7
+2,"d","Tahoma",195.9,"(D)",-
+2,"d","Willamette",669.0,389.7,370.2
+2,"d","Experimental","(D)","(D)",53.8
+2,"d","",,,
+2,"d","Other varieties 1/",651.9,957.3,705.6
+2,"d","",,,
+2,"d","Total",10629.7,9759.3,9417.9
+2,"c",""
+2,"c","See footnote(s) at end of table.","--continued"
+4,"t","National Hop Report: Released December 19, 2025, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+4,"t","Hop Area Harvested, Yield, and Production by Variety – States and United States: 2023-2025 (continued)"
+4,"h","","","",""
+4,"h","State","Area harvested","Area harvested","Area harvested"
+4,"h","and","","",""
+4,"h","variety","2023","2024","2025"
+4,"h","","","",""
+4,"u","","(acres)","(acres)","(acres)"
+4,"d","Washington",,,
+4,"d","Amarillo R, VGXP01",1436,1274,1158
+4,"d","Apollo TM",802,870,522
+4,"d","Azacca R, ADHA-483",401,367,"(D)"
+4,"d","Bravo TM",206,143,114
+4,"d","Cascade",3156,2271,1719
+4,"d","Cashmere",258,140,186
+4,"d","Centennial",2103,2026,2122
+4,"d","Chinook",1216,1006,954
+4,"d","Citra R, HBC 394",6314,4906,5327
+4,"d","Cluster",195,270,217
+4,"d","",,,
+4,"d","Columbus/Tomahawk R /Zeus (CTZ)",5295,4627,4115
+4,"d","Comet",175,159,209
+4,"d","Ekuanot R, HBC 366",373,433,316
+4,"d","El Dorado R",621,565,434
+4,"d","Elani R, YQH 1320",61,58,78
+4,"d","Eureka! TM",621,479,401
+4,"d","HBC 682",2226,2429,2059
+4,"d","Helios TM, HS15619",1006,1379,"(D)"
+4,"d","Idaho 7 R",148,150,150
+4,"d","Krush TM, HBC 586","(NA)","(NA)",331
+4,"d","",,,
+4,"d","Loral R, HBC 291",161,106,"(D)"
+4,"d","Mosaic R, HBC 369",3309,2459,2246
+4,"d","Mt. Hood","(D)","(D)",51
+4,"d","Mt. Rainier",212,"(D)",-
+4,"d","Palisade R, YCR 4",260,315,"(D)"
+4,"d","Pekko R, ADHA-871",1045,"(D)",834
+4,"d","Sabro R, HBC 438",203,204,181
+4,"d","Simcoe R, YCR 14",3483,2873,2962
+4,"d","Super Galena TM",354,355,233
+4,"d","Tahoma",385,121,-
+4,"d","",,,
+4,"d","Talus R, HBC 692",147,95,492
+4,"d","Warrior R, YCR 5",148,147,"(D)"
+4,"d","Willamette",199,173,199
+4,"d","Experimental",602,411,322
+4,"d","",,,
+4,"d","Other varieties 1/",1730,2550,3266
+4,"d","",,,
+4,"d","Total",38851,33361,31198
+4,"d","",,,
+4,"d","United States",54318,44793,41654
+4,"c",""
+4,"c","See footnote(s) at end of table.","--continued"
+7,"t","National Hop Report: Released December 19, 2025, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+7,"t","Hop Area Harvested, Yield, and Production by Variety – States and United States: 2023-2025 (continued)"
+7,"h","","","",""
+7,"h","State","Yield per acre","Yield per acre","Yield per acre"
+7,"h","and","","",""
+7,"h","variety","2023","2024","2025"
+7,"h","","","",""
+7,"u","","(pounds)","(pounds)","(pounds)"
+7,"d","Washington",,,
+7,"d","Amarillo R, VGXP01",1686,1419,1725
+7,"d","Apollo TM",2989,2682,2822
+7,"d","Azacca R, ADHA-483",1980,2020,"(D)"
+7,"d","Bravo TM",2896,2711,3029
+7,"d","Cascade",1957,1839,2028
+7,"d","Cashmere",1949,1695,1735
+7,"d","Centennial",1191,1621,1543
+7,"d","Chinook",1812,1722,1873
+7,"d","Citra R, HBC 394",1585,1573,1641
+7,"d","Cluster",1722,1855,2114
+7,"d","",,,
+7,"d","Columbus/Tomahawk R /Zeus (CTZ)",2465,2496,2622
+7,"d","Comet",1857,1558,1163
+7,"d","Ekuanot R, HBC 366",2335,2021,1962
+7,"d","El Dorado R",2093,1580,2034
+7,"d","Elani R, YQH 1320",2403,2247,2046
+7,"d","Eureka! TM",3028,3119,2800
+7,"d","HBC 682",2032,2043,2425
+7,"d","Helios TM, HS15619",1733,2010,"(D)"
+7,"d","Idaho 7 R",3062,2598,2576
+7,"d","Krush TM, HBC 586","(NA)","(NA)",2265
+7,"d","",,,
+7,"d","Loral R, HBC 291",1989,1807,"(D)"
+7,"d","Mosaic R, HBC 369",2207,2058,2260
+7,"d","Mt. Hood","(D)","(D)",672
+7,"d","Mt. Rainier",2031,"(D)","(X)"
+7,"d","Palisade R, YCR 4",2268,2208,"(D)"
+7,"d","Pekko R, ADHA-871",2319,"(D)",1252
+7,"d","Sabro R, HBC 438",3034,2397,2744
+7,"d","Simcoe R, YCR 14",1539,1527,1503
+7,"d","Super Galena TM",2970,2921,2807
+7,"d","Tahoma",1589,1329,"(X)"
+7,"d","",,,
+7,"d","Talus R, HBC 692",1967,1864,789
+7,"d","Warrior R, YCR 5",2070,1723,"(D)"
+7,"d","Willamette",971,1320,1481
+7,"d","Experimental",1769,1924,1831
+7,"d","",,,
+7,"d","Other varieties 1/",2177,1738,2212
+7,"d","",,,
+7,"d","Total",1971,1922,1990
+7,"d","",,,
+7,"d","United States",1915,1944,1996
+7,"c",""
+7,"c","See footnote(s) at end of table.","--continued"
+5,"t","National Hop Report: Released December 19, 2025, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+5,"t","Hop Area Harvested, Yield, and Production by Variety – States and United States: 2023-2025 (continued)"
+5,"h","","","",""
+5,"h","State","Production","Production","Production"
+5,"h","and","","",""
+5,"h","variety","2023","2024","2025"
+5,"h","","","",""
+5,"u","","(1,000 pounds)","(1,000 pounds)","(1,000 pounds)"
+5,"d","Washington",,,
+5,"d","Amarillo R, VGXP01",2421.1,1807.8,1997.6
+5,"d","Apollo TM",2397.2,2333.3,1473.1
+5,"d","Azacca R, ADHA-483",794.0,741.3,"(D)"
+5,"d","Bravo TM",596.6,387.7,345.3
+5,"d","Cascade",6176.3,4176.4,3486.1
+5,"d","Cashmere",502.8,237.3,322.7
+5,"d","Centennial",2504.7,3284.1,3274.2
+5,"d","Chinook",2203.4,1732.3,1786.8
+5,"d","Citra R, HBC 394",10007.7,7717.1,8741.6
+5,"d","Cluster",335.8,500.9,458.7
+5,"d","",,,
+5,"d","Columbus/Tomahawk R /Zeus (CTZ)",13052.2,11549.0,10789.5
+5,"d","Comet",325.0,247.7,243.1
+5,"d","Ekuanot R, HBC 366",871.0,875.1,620.0
+5,"d","El Dorado R",1299.8,892.7,882.8
+5,"d","Elani R, YQH 1320",146.6,130.3,159.6
+5,"d","Eureka! TM",1880.4,1494.0,1122.8
+5,"d","HBC 682",4523.2,4962.4,4993.1
+5,"d","Helios TM, HS15619",1743.4,2771.8,"(D)"
+5,"d","Idaho 7 R",453.2,389.7,386.4
+5,"d","Krush TM, HBC 586","(NA)","(NA)",749.7
+5,"d","",,,
+5,"d","Loral R, HBC 291",320.2,191.5,"(D)"
+5,"d","Mosaic R, HBC 369",7303.0,5060.6,5076.0
+5,"d","Mt. Hood","(D)","(D)",34.3
+5,"d","Mt. Rainier",430.6,"(D)",-
+5,"d","Palisade R, YCR 4",589.7,695.5,"(D)"
+5,"d","Pekko R, ADHA-871",2423.4,"(D)",1044.2
+5,"d","Sabro R, HBC 438",615.9,489.0,496.7
+5,"d","Simcoe R, YCR 14",5360.3,4387.1,4451.9
+5,"d","Super Galena TM",1051.4,1037.0,654.0
+5,"d","Tahoma",611.8,160.8,-
+5,"d","",,,
+5,"d","Talus R, HBC 692",289.1,177.1,388.2
+5,"d","Warrior R, YCR 5",306.4,253.3,"(D)"
+5,"d","Willamette",193.2,228.4,294.7
+5,"d","Experimental",1064.9,790.8,589.6
+5,"d","",,,
+5,"d","Other varieties 1/",3765.5,4432.1,7225.6
+5,"d","",,,
+5,"d","Total",76559.8,64134.1,62088.3
+5,"d","",,,
+5,"d","United States",104042.5,87072.2,83143.4
+5,"c",""
+5,"f","-  Represents zero."
+5,"f","(D)  Withheld to avoid disclosing data for individual operations."
+5,"f","(NA)  Not available."
+5,"f","(X)  Not applicable."
+5,"f","R  Registered"
+5,"f","TM  Trademark"
+5,"f","1/ Includes data withheld to avoid disclosure of individual operations and varieties not listed."

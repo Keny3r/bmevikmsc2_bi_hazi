@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "vc_640_20",
+  "position": {
+    "x": 882,
+    "y": 20,
+    "z": 1000,
+    "height": 198,
+    "width": 372,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "Avg Recipe Cost (EUR)"
+                }
+              },
+              "queryRef": "fact_beer_cost.Avg Recipe Cost (EUR)",
+              "nativeQueryRef": "Avg Recipe Cost (EUR)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Átlagos Receptköltség'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

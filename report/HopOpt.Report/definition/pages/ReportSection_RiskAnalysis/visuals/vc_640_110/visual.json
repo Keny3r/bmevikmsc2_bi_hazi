@@ -1,0 +1,157 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "vc_640_110",
+  "position": {
+    "x": 632.51753702260316,
+    "y": 19.95323460639127,
+    "z": 2000,
+    "height": 684.39594699922054,
+    "width": 631.5198752922837,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_hop"
+                    }
+                  },
+                  "Property": "hop_name"
+                }
+              },
+              "queryRef": "dim_hop.hop_name",
+              "nativeQueryRef": "Komló"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_hop"
+                    }
+                  },
+                  "Property": "country"
+                }
+              },
+              "queryRef": "dim_hop.country",
+              "nativeQueryRef": "Ország"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_hop"
+                    }
+                  },
+                  "Property": "brewing_purpose"
+                }
+              },
+              "queryRef": "dim_hop.brewing_purpose",
+              "nativeQueryRef": "Típus"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_hop_market"
+                    }
+                  },
+                  "Property": "area_ha"
+                }
+              },
+              "queryRef": "fact_hop_market.area_ha",
+              "nativeQueryRef": "Terület (ha)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_hop_market"
+                    }
+                  },
+                  "Property": "production_tonnes"
+                }
+              },
+              "queryRef": "fact_hop_market.production_tonnes",
+              "nativeQueryRef": "Termés (t)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_hop_market"
+                    }
+                  },
+                  "Property": "price_eur_per_kg"
+                }
+              },
+              "queryRef": "fact_hop_market.price_eur_per_kg",
+              "nativeQueryRef": "Ár (€/kg)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_hop_market"
+                    }
+                  },
+                  "Property": "price_yoy_change_pct"
+                }
+              },
+              "queryRef": "fact_hop_market.price_yoy_change_pct",
+              "nativeQueryRef": "Ár Δ (%)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_hop_market"
+                    }
+                  },
+                  "Property": "production_yoy_change_pct"
+                }
+              },
+              "queryRef": "fact_hop_market.production_yoy_change_pct",
+              "nativeQueryRef": "Termés Δ (%)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Komlópiaci statisztikák és éves ingadozások'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

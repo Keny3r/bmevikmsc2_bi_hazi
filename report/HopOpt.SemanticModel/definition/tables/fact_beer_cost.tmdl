@@ -1,0 +1,164 @@
+table fact_beer_cost
+	lineageTag: 8bc72594-4c18-41c1-a7ac-78c10b91f1b4
+
+	measure 'Total Hop Cost (EUR)' = SUM(fact_beer_cost[hop_cost_eur])
+		formatString: #,0.00 €
+		lineageTag: 6e5fecde-18f7-453f-a320-0a82956bd59d
+
+	measure 'Substituted Cost (EUR)' = SUM(fact_beer_cost[substitute_cost_eur])
+		formatString: #,0.00 €
+		lineageTag: b885642f-62da-43fd-9837-5fcfa6ffcf1a
+
+	measure 'Total Potential Savings (EUR)' = SUM(fact_beer_cost[potential_savings_eur])
+		formatString: #,0.00 €
+		lineageTag: 7ea191e3-ed74-4eaf-96fe-e161a2a0ce9b
+
+	measure 'Avg Recipe Cost (EUR)' = AVERAGEX(VALUES(dim_recipe[recipe_sk]), CALCULATE(SUM(fact_beer_cost[hop_cost_eur])))
+		formatString: #,0.00 €
+		lineageTag: cf765214-b935-4cf6-911d-b29e12c63de9
+
+	measure 'Avg Flavor Risk Score' = AVERAGE(fact_beer_cost[flavor_risk_score])
+		formatString: 0.00%
+		lineageTag: 94f9bf42-07c1-4b2e-94cf-1d4caa49d29c
+
+	column beer_cost_fact_sk
+		dataType: int64
+		lineageTag: cfa8b2d8-c629-4063-9512-5306fbde2619
+		summarizeBy: none
+		sourceColumn: beer_cost_fact_sk
+
+	column time_sk
+		dataType: int64
+		lineageTag: 9eb5d9f5-174f-41b3-aa48-175c8d51158a
+		summarizeBy: none
+		sourceColumn: time_sk
+
+	column recipe_sk
+		dataType: int64
+		lineageTag: 84d7c6f6-62c7-4487-a6d9-5290d880df5c
+		summarizeBy: none
+		sourceColumn: recipe_sk
+
+	column hop_sk
+		dataType: int64
+		lineageTag: 33f08bcc-c4de-4ed0-a0ce-49f48d73fbac
+		summarizeBy: none
+		sourceColumn: hop_sk
+
+	column original_hop_name
+		dataType: string
+		lineageTag: a1b4565e-4b9a-4e51-889b-e4dd784b7b0a
+		sourceColumn: original_hop_name
+
+	column recommended_substitute_hop_sk
+		dataType: int64
+		lineageTag: d1992b41-80fb-4eb5-93da-885125412b69
+		summarizeBy: none
+		sourceColumn: recommended_substitute_hop_sk
+
+	column recommended_substitute_hop_name
+		dataType: string
+		lineageTag: c84fe446-0576-46ba-81d4-35a9455b7a54
+		sourceColumn: recommended_substitute_hop_name
+
+	column is_substituted
+		dataType: boolean
+		lineageTag: e28bc4a0-efc5-4150-bccb-70a8c4979418
+		sourceColumn: is_substituted
+
+	column addition_order
+		dataType: int64
+		lineageTag: 6f9cdd3b-cbc8-42e7-9c5b-5c90ede1f765
+		sourceColumn: addition_order
+
+	column add_stage
+		dataType: string
+		lineageTag: d1057096-03a1-4a38-9b37-08c758cc2248
+		sourceColumn: add_stage
+
+	column attribute
+		dataType: string
+		lineageTag: 6039fe9a-1cc1-4b76-a123-d9e157d6cde1
+		sourceColumn: attribute
+
+	column amount_g
+		dataType: double
+		lineageTag: 9ba819f5-20d3-4578-bedb-d6a6dc22ed6c
+		sourceColumn: amount_g
+
+	column amount_kg
+		dataType: double
+		lineageTag: af6c53b5-09df-4346-b020-41a36cccc6dd
+		sourceColumn: amount_kg
+
+	column unit_price_eur_per_kg
+		dataType: double
+		lineageTag: 4338244d-a08b-4ca7-afda-5daced1a4a7e
+		sourceColumn: unit_price_eur_per_kg
+
+	column substitute_unit_price_eur_per_kg
+		dataType: double
+		lineageTag: 1916b92f-c5bc-43df-a5e6-890a95c23958
+		sourceColumn: substitute_unit_price_eur_per_kg
+
+	column hop_cost_eur
+		dataType: double
+		lineageTag: cef8b26d-f35d-4ecf-8231-0faed5245a0c
+		sourceColumn: hop_cost_eur
+
+	column substitute_cost_eur
+		dataType: double
+		lineageTag: 453f8610-fd45-4078-8508-4fd3f2df555a
+		sourceColumn: substitute_cost_eur
+
+	column potential_savings_eur
+		dataType: double
+		lineageTag: bb41c7d0-bd38-44f0-97ed-f169d6eed098
+		sourceColumn: potential_savings_eur
+
+	column potential_savings_pct
+		dataType: double
+		lineageTag: a258006b-59d5-4846-b282-70d3e4020fdf
+		sourceColumn: potential_savings_pct
+
+	column similarity_score
+		dataType: double
+		lineageTag: 2784417b-2ce4-4fc2-aecd-ab054bde9179
+		sourceColumn: similarity_score
+
+	column flavor_risk_score
+		dataType: double
+		lineageTag: 73330a7e-589c-4d9d-802d-514bc072e094
+		sourceColumn: flavor_risk_score
+
+	column alpha_diff
+		dataType: double
+		lineageTag: 491d8289-2c08-45bf-a44d-a4648baf49bf
+		sourceColumn: alpha_diff
+
+	column recipe_total_cost_eur
+		dataType: double
+		lineageTag: ee000bf8-491e-4a62-86bc-36209e41684b
+		sourceColumn: recipe_total_cost_eur
+
+	column recipe_substituted_total_cost_eur
+		dataType: double
+		lineageTag: 19210da7-c830-480c-882c-db959cd03406
+		sourceColumn: recipe_substituted_total_cost_eur
+
+	column recipe_total_savings_eur
+		dataType: double
+		lineageTag: a4db7fe4-15b0-4ce1-bcce-5cd9b0b2b924
+		sourceColumn: recipe_total_savings_eur
+
+	partition fact_beer_cost = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "hopopt_dwh"),
+				    gold_fact_beer_cost = Source{[Schema="gold",Item="fact_beer_cost"]}[Data]
+				in
+				    gold_fact_beer_cost
+
+	annotation PBI_ResultType = Table
+

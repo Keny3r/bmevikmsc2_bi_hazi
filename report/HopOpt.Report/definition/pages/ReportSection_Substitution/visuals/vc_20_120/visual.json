@@ -1,0 +1,311 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "vc_20_120",
+  "position": {
+    "x": 20,
+    "y": 312,
+    "z": 3000,
+    "height": 386,
+    "width": 1230,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_recipe"
+                    }
+                  },
+                  "Property": "recipe_name"
+                }
+              },
+              "queryRef": "dim_recipe.recipe_name",
+              "nativeQueryRef": "recipe_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "addition_order"
+                }
+              },
+              "queryRef": "fact_beer_cost.addition_order",
+              "nativeQueryRef": "#"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "add_stage"
+                }
+              },
+              "queryRef": "fact_beer_cost.add_stage",
+              "nativeQueryRef": "Fázis"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "original_hop_name"
+                }
+              },
+              "queryRef": "fact_beer_cost.original_hop_name",
+              "nativeQueryRef": "Eredeti komló"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "amount_g"
+                }
+              },
+              "queryRef": "fact_beer_cost.amount_g",
+              "nativeQueryRef": "Mennyiség (g)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "hop_cost_eur"
+                }
+              },
+              "queryRef": "fact_beer_cost.hop_cost_eur",
+              "nativeQueryRef": "Eredeti ár (€)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "recommended_substitute_hop_name"
+                }
+              },
+              "queryRef": "fact_beer_cost.recommended_substitute_hop_name",
+              "nativeQueryRef": "Javasolt alternatíva"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "substitute_cost_eur"
+                }
+              },
+              "queryRef": "fact_beer_cost.substitute_cost_eur",
+              "nativeQueryRef": "Új ár (€)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "potential_savings_eur"
+                }
+              },
+              "queryRef": "fact_beer_cost.potential_savings_eur",
+              "nativeQueryRef": "Megtakarítás (€)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "potential_savings_pct"
+                }
+              },
+              "queryRef": "fact_beer_cost.potential_savings_pct",
+              "nativeQueryRef": "Megtakarítás (%)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "flavor_risk_score"
+                }
+              },
+              "queryRef": "fact_beer_cost.flavor_risk_score",
+              "nativeQueryRef": "Ízkockázat (0-1)"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "92D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "fact_beer_cost.substitute_cost_eur"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "108D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "fact_beer_cost.potential_savings_eur"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "108D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "fact_beer_cost.potential_savings_pct"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "91D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "fact_beer_cost.flavor_risk_score"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "195D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "fact_beer_cost.recommended_substitute_hop_name"
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Összetevők költségbontása és komlócserék javaslata (Dinamikus szimuláció)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "ef0205afd8d136205f2a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_beer_cost"
+              }
+            },
+            "Property": "original_hop_name"
+          }
+        },
+        "type": "Categorical",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

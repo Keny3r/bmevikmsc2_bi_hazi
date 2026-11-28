@@ -1,0 +1,115 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "vc_640_120",
+  "position": {
+    "x": 510,
+    "y": 256,
+    "z": 3000,
+    "height": 446,
+    "width": 744,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_recipe"
+                    }
+                  },
+                  "Property": "recipe_name"
+                }
+              },
+              "queryRef": "dim_recipe.recipe_name",
+              "nativeQueryRef": "Recept neve"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_recipe"
+                    }
+                  },
+                  "Property": "style"
+                }
+              },
+              "queryRef": "dim_recipe.style",
+              "nativeQueryRef": "Stílus"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_recipe"
+                    }
+                  },
+                  "Property": "abv"
+                }
+              },
+              "queryRef": "dim_recipe.abv",
+              "nativeQueryRef": "ABV %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_recipe"
+                    }
+                  },
+                  "Property": "ibu"
+                }
+              },
+              "queryRef": "dim_recipe.ibu",
+              "nativeQueryRef": "IBU"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_beer_cost"
+                    }
+                  },
+                  "Property": "Total Hop Cost (EUR)"
+                }
+              },
+              "queryRef": "fact_beer_cost.Total Hop Cost (EUR)",
+              "nativeQueryRef": "Komlóköltség (EUR)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Receptek részletes alapadatai és költsége'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
